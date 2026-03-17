@@ -1,0 +1,164 @@
+Tue Jan 20 21:26:43 2026 | USER=Ananya Vaish | EVENT=CREATED | FILE=C:\Users\Public\New folder\testing\New Text Document.txt
+Tue Jan 20 21:27:12 2026 | USER=Ananya Vaish | EVENT=CREATED | FILE=C:\Users\Public\New folder\testing\New Text Document.txt
+Tue Jan 20 21:27:42 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\New folder\testing\has_pii.txt
+Tue Jan 20 21:28:11 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\New folder\testing\example.txt
+Tue Jan 20 21:28:11 2026 | USER=Ananya Vaish | EVENT=DELETED | FILE=C:\Users\Public\New folder\testing\example.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\123\test.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image1080.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image192.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image208.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image240.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image32.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image40.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image424.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image448.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image48.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image64.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image96.jpg
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\360 Total Security.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Apache NetBeans IDE 20.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\AutoCAD 2025 - English.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Avast Free Antivirus.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks 5.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks Multi-Instance Manager.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Google Chrome.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VirtualBox.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VM VirtualBox.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Steam.lnk
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\lastduet.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Downloads\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\RecordedTV.library-ms
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Music\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\dlp_audit.log
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test3.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\has_pii.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\please.txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\qwe].txt
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Pictures\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Videos\desktop.ini
+Tue Jan 20 22:04:32 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 39 files
+Tue Jan 20 22:04:33 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Desktop\desktop.ini
+Tue Jan 20 22:05:05 2026 | USER=Ananya Vaish | EVENT=CREATED | FILE=C:\Users\Public\New folder\testing\has_pii - Copy.txt
+Tue Jan 20 22:05:05 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\New folder\testing\has_pii - Copy.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\123\test.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image1080.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image192.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image208.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image240.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image32.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image40.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image424.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image448.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image48.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image64.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image96.jpg
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\360 Total Security.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Apache NetBeans IDE 20.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\AutoCAD 2025 - English.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Avast Free Antivirus.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks 5.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks Multi-Instance Manager.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Google Chrome.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VirtualBox.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VM VirtualBox.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Steam.lnk
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\lastduet.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Downloads\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\RecordedTV.library-ms
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Music\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\dlp_audit.log
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test3.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\has_pii - Copy.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\has_pii.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\please.txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\qwe].txt
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Pictures\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Videos\desktop.ini
+Tue Jan 20 22:05:24 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 40 files
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\AccountPictures\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Documents\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Downloads\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Libraries\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Music\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Pictures\desktop.ini
+Tue Jan 20 22:05:38 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\Videos\desktop.ini
+Tue Jan 20 22:05:43 2026 | USER=Ananya Vaish | EVENT=CREATED | FILE=C:\Users\Public\has_pii.txt
+Tue Jan 20 22:05:43 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\has_pii.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\has_pii.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\123\test.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image1080.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image192.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image208.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image240.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image32.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image40.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image424.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image448.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image48.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image64.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\AccountPictures\S-1-5-21-3471935649-3851748658-1349743336-1001\{BDF2CF49-2799-4F12-AB0C-361061DD5321}-Image96.jpg
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\360 Total Security.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Apache NetBeans IDE 20.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\AutoCAD 2025 - English.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Avast Free Antivirus.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks 5.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\BlueStacks Multi-Instance Manager.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Google Chrome.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VirtualBox.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Oracle VM VirtualBox.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Desktop\Steam.lnk
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Documents\lastduet.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Downloads\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Libraries\RecordedTV.library-ms
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Music\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\dlp_audit.log
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\test3.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\has_pii - Copy.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\has_pii.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\please.txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\New folder\testing\qwe].txt
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Pictures\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_FILE | FILE=C:\Users\Public\Videos\desktop.ini
+Tue Jan 20 22:50:40 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 22:54:01 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 22:54:01 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 23:20:11 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 23:20:11 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 23:21:06 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 23:21:06 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 23:23:20 2026 | USER=Ananya Vaish | EVENT=MODIFIED | FILE=C:\Users\Public\desktop.ini
+Tue Jan 20 23:26:07 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 23:26:07 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 23:39:52 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 23:39:52 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Tue Jan 20 23:50:26 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Tue Jan 20 23:50:26 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Wed Jan 21 00:00:10 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Wed Jan 21 00:00:10 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Wed Jan 21 00:08:09 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Wed Jan 21 00:08:09 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Wed Jan 21 00:08:11 2026 | USER=Ananya Vaish | EVENT=EMAIL_SENT_MONITORED | FILE=Sent email to Test <this.is.just.an.example.mail@gmail.com> | Subject: Test 1
+Wed Jan 21 00:28:23 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_START | FILE=System startup
+Wed Jan 21 00:28:23 2026 | USER=Ananya Vaish | EVENT=BASELINE_SCAN_END | FILE=Scanned 41 files
+Wed Jan 21 00:28:26 2026 | USER=Ananya Vaish | EVENT=EMAIL_SENT_MONITORED | FILE=Sent email to Test <this.is.just.an.example.mail@gmail.com> | Subject: Test 1
